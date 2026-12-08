@@ -99,10 +99,12 @@ Gained practical exposure to a professional IT environment and continued develop
 
 <div align="center">
 
-![Bikranta's GitHub stats](https://github-readme-stats.vercel.app/api?username=Bikranta10&show_icons=true&hide_border=true&rank_icon=github)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bikranta10&layout=compact&hide_border=true)
+![Bikranta's GitHub stats](./profile/stats.svg)
+![Top languages](./profile/top-langs.svg)
 
 </div>
+
+> These cards are generated and refreshed automatically by GitHub Actions in this repository.
 
 ---
 
